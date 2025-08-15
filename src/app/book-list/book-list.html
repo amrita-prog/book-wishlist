@@ -1,0 +1,12 @@
+<div class="add-book-form">
+  <input [(ngModel)]="newBook" placeholder="New book" />
+  <button (click)="addBook()">Add Book</button>
+</div>
+
+<div *ngFor="let book of books">
+  <book-item
+    [book]="book"
+    (delete)="onDelete.emit(book.id)"
+    (toggle)="onToggle.emit(book.id)"
+  ></book-item>
+</div>

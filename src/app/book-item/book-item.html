@@ -1,0 +1,9 @@
+<div class="book-item">
+  <span [style.textDecoration]="book.read ? 'line-through' : 'none'">
+    {{ book.title }}
+  </span>
+  <div class="buttons">
+    <button class="toggle-btn" (click)="toggle.emit(book.id)">Toggle</button>
+    <button class="delete-btn" (click)="delete.emit(book.id)">Delete</button>
+  </div>
+</div>

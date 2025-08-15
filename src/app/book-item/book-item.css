@@ -1,0 +1,62 @@
+.book-item {
+  margin: 12px 0;
+  padding: 14px 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Book title */
+.book-item span {
+  font-size: 1.1rem;
+  font-weight: 500;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+}
+
+/* If read, apply line-through + gray style */
+.book-item span[style*="line-through"] {
+  color: #888;
+  font-style: italic;
+  opacity: 0.75;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* Common button styles */
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Toggle Button - Purple */
+.toggle-btn {
+  background-color: #6a0dad;
+}
+.toggle-btn:hover {
+  background-color: #5901a5;
+  transform: scale(1.05);
+}
+
+/* Delete Button - Deep Red */
+.delete-btn {
+  background-color: #d63031;
+}
+.delete-btn:hover {
+  background-color: #b22222;
+  transform: scale(1.05);
+}
